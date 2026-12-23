@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000085",
+  "title": "Adaptive CVD palettes",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Preserve reported dark and light semantic palettes, label contrast and hatching; independently test CVD.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000028",
+    "IDEA-000029",
+    "IDEA-000030",
+    "IDEA-000031",
+    "IDEA-000032",
+    "IDEA-000033"
+  ],
+  "acceptance_criteria": [
+    "Preserve reported dark and light semantic palettes, label contrast and hatching; independently test CVD.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

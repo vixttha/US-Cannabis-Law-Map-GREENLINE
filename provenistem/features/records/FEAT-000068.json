@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000068",
+  "title": "Evidence register",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Evidence register within GREENLINE's US cannabis law scope.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000009",
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Demonstrate evidence register against applicable jurisdiction data and retain reproducible source and test evidence.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000043",
+  "title": "Composable rules engine",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Evaluate applicable rules independently with explicit exception precedence.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000018",
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Evaluate applicable rules independently with explicit exception precedence.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

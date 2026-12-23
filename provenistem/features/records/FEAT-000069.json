@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000069",
+  "title": "Five-tier authority",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Enforce five authority tiers; secondary/supporting sources cannot be verified.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [],
+  "acceptance_criteria": [
+    "Enforce five authority tiers; secondary/supporting sources cannot be verified.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

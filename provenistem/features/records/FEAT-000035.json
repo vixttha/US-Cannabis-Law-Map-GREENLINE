@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000035",
+  "title": "Eleven interstate presets",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Verify I-75, I-95 segment and full, I-80, I-90, I-10, I-5, I-40, I-70 segment, I-35 and I-25 against official routes.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [],
+  "acceptance_criteria": [
+    "Verify I-75, I-95 segment and full, I-80, I-90, I-10, I-5, I-40, I-70 segment, I-35 and I-25 against official routes.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

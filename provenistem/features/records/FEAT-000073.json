@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000073",
+  "title": "Per-claim freshness",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Evaluate bound claims only; aging 120–180 days, stale over 180; detect missing, invalid, future, obsolete and pending dates.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000020"
+  ],
+  "acceptance_criteria": [
+    "Evaluate bound claims only; aging 120–180 days, stale over 180; detect missing, invalid, future, obsolete and pending dates.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000092",
+  "title": "Canonical modular source",
+  "summary": "Approved architecture direction; implementation unverified. One canonical modular source; preserve historical Node build as reported.",
+  "kind": "workflow",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000001"
+  ],
+  "acceptance_criteria": [
+    "One canonical modular source; preserve historical Node build as reported.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

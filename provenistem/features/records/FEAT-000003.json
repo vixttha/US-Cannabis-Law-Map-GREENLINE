@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000003",
+  "title": "Color-independent hatching",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Use distinct SVG patterns independent of color.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [],
+  "acceptance_criteria": [
+    "Use distinct SVG patterns independent of color.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

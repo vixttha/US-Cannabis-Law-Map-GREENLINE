@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000094",
+  "title": "Multi-file website",
+  "summary": "Approved architecture direction; implementation unverified. Generate hosted multi-file edition from same canonical source.",
+  "kind": "workflow",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000006",
+    "IDEA-000046"
+  ],
+  "acceptance_criteria": [
+    "Generate hosted multi-file edition from same canonical source.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

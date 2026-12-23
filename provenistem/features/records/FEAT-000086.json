@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000086",
+  "title": "Accessible controls and focus",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Test keyboard, focus traps, Escape, 44px targets and screen readers; contrast alone is insufficient.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000037",
+    "IDEA-000038",
+    "IDEA-000039",
+    "IDEA-000040"
+  ],
+  "acceptance_criteria": [
+    "Test keyboard, focus traps, Escape, 44px targets and screen readers; contrast alone is insufficient.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000058",
+  "title": "Deterministic aggregation",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Aggregate deterministically without overriding valid statutory exceptions.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [],
+  "acceptance_criteria": [
+    "Aggregate deterministically without overriding valid statutory exceptions.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

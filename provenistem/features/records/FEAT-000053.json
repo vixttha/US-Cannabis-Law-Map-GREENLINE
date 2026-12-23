@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000053",
+  "title": "Federal hemp and prescription exceptions",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Verify hemp composition and authorized prescription exceptions before prohibition; thresholds and dates remain unverified.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000009",
+    "IDEA-000011",
+    "IDEA-000018"
+  ],
+  "acceptance_criteria": [
+    "Verify hemp composition and authorized prescription exceptions before prohibition; thresholds and dates remain unverified.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

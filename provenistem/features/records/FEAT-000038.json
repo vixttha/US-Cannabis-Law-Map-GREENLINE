@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000038",
+  "title": "Minimum-transition bridge suggestions",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Minimum-transition bridge suggestions within GREENLINE's US cannabis law scope.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [],
+  "acceptance_criteria": [
+    "Demonstrate minimum-transition bridge suggestions against applicable jurisdiction data and retain reproducible source and test evidence.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

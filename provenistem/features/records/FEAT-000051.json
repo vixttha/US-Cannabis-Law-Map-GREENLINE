@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000051",
+  "title": "Medical authorization expiration",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Medical authorization expiration within GREENLINE's US cannabis law scope.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [],
+  "acceptance_criteria": [
+    "Demonstrate medical authorization expiration against applicable jurisdiction data and retain reproducible source and test evidence.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

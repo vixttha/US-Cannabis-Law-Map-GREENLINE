@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000095",
+  "title": "Rollup and deterministic assembly",
+  "summary": "Approved architecture direction; implementation unverified. Use Rollup and deterministic HTML assembly, replacing historical Node-only direction.",
+  "kind": "workflow",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000003",
+    "IDEA-000004"
+  ],
+  "acceptance_criteria": [
+    "Use Rollup and deterministic HTML assembly, replacing historical Node-only direction.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

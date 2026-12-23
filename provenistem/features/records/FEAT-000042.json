@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000042",
+  "title": "Federal interstate advisories",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Verify federal interstate restrictions and applicable exceptions against primary law; avoid blanket unsupported claims.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000018",
+    "IDEA-000009"
+  ],
+  "acceptance_criteria": [
+    "Verify federal interstate restrictions and applicable exceptions against primary law; avoid blanket unsupported claims.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

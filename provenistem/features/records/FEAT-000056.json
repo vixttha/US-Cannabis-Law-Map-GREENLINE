@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000056",
+  "title": "Reciprocity restrictions",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Apply product, activity and quantity caps to every reciprocity branch.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [],
+  "acceptance_criteria": [
+    "Apply product, activity and quantity caps to every reciprocity branch.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

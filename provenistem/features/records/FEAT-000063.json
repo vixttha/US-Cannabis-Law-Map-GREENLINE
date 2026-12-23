@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000063",
+  "title": "Federal property and corridors",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Federal property and corridors within GREENLINE's US cannabis law scope.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000013",
+    "IDEA-000014",
+    "IDEA-000019"
+  ],
+  "acceptance_criteria": [
+    "Demonstrate federal property and corridors against applicable jurisdiction data and retain reproducible source and test evidence.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000002",
+  "title": "Four-tier legal classification",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Four tiers: fully illegal, restricted medical, medical only, adult-use 21+; document classification exceptions.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [],
+  "acceptance_criteria": [
+    "Four tiers: fully illegal, restricted medical, medical only, adult-use 21+; document classification exceptions.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

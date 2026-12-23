@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000011",
+  "title": "Federal litigation monitoring",
+  "summary": "Research, deferred work or proposed direction from the project handoff. Federal litigation monitoring.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "GREENLINE historical reconciliation and supplied v0.0.17–v0.0.23 handoff"
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "legal-evidence"
+  ],
+  "benefits": [
+    "Preserve project direction and prevent loss of prior research."
+  ],
+  "risks": [
+    "Requires reconciliation with actual source and owner decisions before implementation."
+  ],
+  "related_ideas": [],
+  "evidence": []
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000032",
+  "title": "Forty-stop capacity",
+  "summary": "Historical handoff reports this capability; source and test evidence not independently verified. Accept up to 40 stops; report discardedStopCount and force incomplete on truncation.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [],
+  "acceptance_criteria": [
+    "Accept up to 40 stops; report discardedStopCount and force incomplete on truncation.",
+    "Verify applicable legal claims against primary authority; do not assert delivery without source and test receipts."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}
